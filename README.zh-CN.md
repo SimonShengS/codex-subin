@@ -74,15 +74,15 @@ Efficient 仅修改 `worker`：改用 `gpt-6-luna / max`。它追求更低成本
 
 | 角色 | 模型 | 档位 | 设计意图 |
 |---|---|---:|---|
-| `default` | `gpt-6.2-astra` | `medium` | 通用委派与兜底路由 |
-| `explorer` | `gpt-6.2-sol` | `low` | 聚焦证据与执行路径发现 |
-| `analyst` | `gpt-6.2-astra` | `high` | 方案比较、架构与综合分析 |
-| `worker` | `gpt-6.2-astra` | `medium` | 有界实现、调试与修复 |
-| `verifier` | `gpt-6.2-astra` | `medium` | 针对明确标准的客观验证 |
-| `reviewer` | `gpt-6.2-astra` | `high` | 有界的常规产物审查 |
-| `deep_reviewer` | `gpt-6.2-astra` | `xhigh` | 前提与跨边界挑战 |
+| `default` | `gpt-6.3-astra` | `medium` | 通用委派与兜底路由 |
+| `explorer` | `gpt-6.3-astra` | `low` | 聚焦证据与执行路径发现 |
+| `analyst` | `gpt-6.3-astra` | `xhigh` | 方案比较、架构与综合分析 |
+| `worker` | `gpt-6.3-astra` | `medium` | 有界实现、调试与修复 |
+| `verifier` | `gpt-6.3-astra` | `medium` | 针对明确标准的客观验证 |
+| `reviewer` | `gpt-6.3-astra` | `high` | 有界的常规产物审查 |
+| `deep_reviewer` | `gpt-6.3-astra` | `xhigh` | 前提与跨边界挑战 |
 
-Premium 的 [Profile 决策记录](profiles/premium/PROFILE.md)区分官方模型信息与这些固定分工的本地依据。历史探针不能证明当前配置已激活；相对质量、耗时和消耗仍待验证。
+Premium 的 [Profile 决策记录](profiles/premium/PROFILE.md)记录维护者的 Codex 模型目录和档位选择依据。历史探针不能证明当前配置已激活；相对质量、耗时和消耗仍待验证。
 
 三套包都包含完整七个 TOML，角色描述、权限与指令完全相同，仅模型与 effort 不同，不存在隐式继承链。
 
@@ -92,7 +92,7 @@ Premium 的 [Profile 决策记录](profiles/premium/PROFILE.md)区分官方模�
 
 不要机械地把所有角色升到 `max`。Effort 不是放之四海皆准的质量阶梯：更高档位可能增加时间和 token，却不改善特定工作。把高推理需求路由给 `analyst` 或 `deep_reviewer`，让高频实现和明确验证保持有界。
 
-Explorer 固定为 `low`，负责聚焦的证据发现；方案比较、因果综合和架构决策属于 Analyst。普通委派保持注册角色的模型与档位，按工作边界选角色，而不是为获得更高档位改名路由。模型详情见官方 [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) 和 [GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) 页面。参考 OpenAI 的 [effort 指导](https://developers.openai.com/api/docs/guides/deployment-checklist)，用代表性任务评估档位选择。这些映射是维护者选择，不代表经过测量的跨模型等效关系，也不保证更高档位必然更好。
+Explorer 固定为 `low`，负责聚焦的证据发现；方案比较、因果综合和架构决策属于 Analyst。普通委派保持注册角色的模型与档位，按工作边界选角色，而不是为获得更高档位改名路由。Quality 和 Efficient 的模型详情见官方 [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) 页面。参考 OpenAI 的 [effort 指导](https://developers.openai.com/api/docs/guides/deployment-checklist)，用代表性任务评估档位选择。这些映射是维护者选择，不代表经过测量的跨模型等效关系，也不保证更高档位必然更好。
 
 Provider 专用 Agent 属于可选扩展，不计入七文件包。对于已有 codebase-memory 安装，维护者同时将 `codebase-memory` 和 `codebase-memory-scout` 固定为 `gpt-6.2-sol / medium`，将 `codebase-memory-auditor` 固定为 `gpt-6.2-sol / high`。保留 provider 的工具与只读指令；本项目不打包与具体安装有关的 MCP 配置。
 

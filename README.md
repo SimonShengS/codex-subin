@@ -74,15 +74,15 @@ The Efficient Profile is identical except for `worker`, which uses `gpt-6-luna /
 
 | Role | Model | Effort | Reasoning posture |
 |---|---|---:|---|
-| `default` | `gpt-6.2-astra` | `medium` | General delegated work and fallback |
-| `explorer` | `gpt-6.2-sol` | `low` | Focused evidence and execution-path discovery |
-| `analyst` | `gpt-6.2-astra` | `high` | Alternatives, architecture, and synthesis |
-| `worker` | `gpt-6.2-astra` | `medium` | Scoped implementation, debugging, and fixes |
-| `verifier` | `gpt-6.2-astra` | `medium` | Objective checks with explicit criteria |
-| `reviewer` | `gpt-6.2-astra` | `high` | Bounded routine artifact review |
-| `deep_reviewer` | `gpt-6.2-astra` | `xhigh` | Premise and cross-boundary challenge |
+| `default` | `gpt-6.3-astra` | `medium` | General delegated work and fallback |
+| `explorer` | `gpt-6.3-astra` | `low` | Focused evidence and execution-path discovery |
+| `analyst` | `gpt-6.3-astra` | `xhigh` | Alternatives, architecture, and synthesis |
+| `worker` | `gpt-6.3-astra` | `medium` | Scoped implementation, debugging, and fixes |
+| `verifier` | `gpt-6.3-astra` | `medium` | Objective checks with explicit criteria |
+| `reviewer` | `gpt-6.3-astra` | `high` | Bounded routine artifact review |
+| `deep_reviewer` | `gpt-6.3-astra` | `xhigh` | Premise and cross-boundary challenge |
 
-Premium's [Profile decision record](profiles/premium/PROFILE.md) separates official model information from the local rationale behind these fixed assignments. Historical probes do not verify activation of this mapping; comparative quality, elapsed time, and consumption remain unverified.
+Premium's [Profile decision record](profiles/premium/PROFILE.md) records the model listed in the maintainer’s Codex catalog and the rationale for these assignments. Historical probes do not verify activation of this mapping; comparative quality, elapsed time, and consumption remain unverified.
 
 All three packages contain all seven TOMLs and preserve identical role descriptions, permissions, and instructions; only model and effort vary. There is no hidden inheritance chain.
 
@@ -92,7 +92,7 @@ Start with Quality for daily work when correctness and effect matter more than t
 
 Do not mechanically raise every role to `max`. Effort is not a universal quality ladder: a higher setting may consume more time and tokens without improving a particular workload. Route high-reasoning work to `analyst` or `deep_reviewer`; keep frequent execution and explicit verification bounded.
 
-Explorer remains a focused evidence-discovery role at `low`; alternatives, causal synthesis, and architecture decisions belong to Analyst. Keep the registered pair fixed for ordinary delegation and select the role by its work boundary rather than to obtain a higher effort. See the official [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) and [GPT-6.2 Astra](https://developers.openai.com/api/docs/models/gpt-6.2-astra) model pages for model details. Evaluate effort choices on representative tasks using OpenAI's [effort guidance](https://developers.openai.com/api/docs/guides/deployment-checklist). These mappings are maintainer choices, not measured cross-model equivalents or a guarantee that more effort helps.
+Explorer remains a focused evidence-discovery role at `low`; alternatives, causal synthesis, and architecture decisions belong to Analyst. Keep the registered pair fixed for ordinary delegation and select the role by its work boundary rather than to obtain a higher effort. See the official [GPT-6.2 Sol](https://developers.openai.com/api/docs/models/gpt-6.2-sol) page for Quality and Efficient model details. Evaluate effort choices on representative tasks using OpenAI's [effort guidance](https://developers.openai.com/api/docs/guides/deployment-checklist). These mappings are maintainer choices, not measured cross-model equivalents or a guarantee that more effort helps.
 
 Provider-specific agents are optional extensions, outside the seven-file packages. For existing codebase-memory installations, the maintainer also pins `codebase-memory` and `codebase-memory-scout` to `gpt-6.2-sol / medium`, and `codebase-memory-auditor` to `gpt-6.2-sol / high`. Keep the provider's tools and read-only instructions; its installation-specific MCP configuration is not bundled here.
 

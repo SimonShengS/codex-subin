@@ -4,6 +4,10 @@ All notable changes to Codex Subin are documented here.
 
 ## [Unreleased]
 
+### Premium GPT-6.3 Astra — 2026-12-12
+
+- Upgraded all seven Premium roles to `gpt-6.3-astra` and raised `analyst` from `high` to `xhigh`.
+
 ### GPT-6.2 model pins — 2026-11-18
 
 - Replaced GPT-6.1 Sol pins with GPT-6.2 Sol across the three Profile Packages, optional Session Defaults, and documented codebase-memory recommendations. Updated Premium's six GPT-6 Astra pins to GPT-6.2 Astra.
