@@ -77,10 +77,10 @@ Efficient 仅修改 `worker`：改用 `gpt-6-luna / max`。它追求更低成本
 | `default` | `gpt-6.3-astra` | `medium` | 通用委派与兜底路由 |
 | `explorer` | `gpt-6.3-astra` | `low` | 聚焦证据与执行路径发现 |
 | `analyst` | `gpt-6.3-astra` | `xhigh` | 方案比较、架构与综合分析 |
-| `worker` | `gpt-6.3-astra` | `medium` | 有界实现、调试与修复 |
-| `verifier` | `gpt-6.3-astra` | `medium` | 针对明确标准的客观验证 |
+| `worker` | `gpt-6.3-astra` | `high` | 有界实现、调试与修复 |
+| `verifier` | `gpt-6.3-astra` | `high` | 针对明确标准的客观验证 |
 | `reviewer` | `gpt-6.3-astra` | `high` | 有界的常规产物审查 |
-| `deep_reviewer` | `gpt-6.3-astra` | `xhigh` | 前提与跨边界挑战 |
+| `deep_reviewer` | `gpt-6.3-astra` | `max` | 前提与跨边界挑战 |
 
 Premium 的 [Profile 决策记录](profiles/premium/PROFILE.md)记录维护者的 Codex 模型目录和档位选择依据。历史探针不能证明当前配置已激活；相对质量、耗时和消耗仍待验证。
 

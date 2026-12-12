@@ -7,6 +7,7 @@ All notable changes to Codex Subin are documented here.
 ### Premium GPT-6.3 Astra — 2026-12-12
 
 - Upgraded all seven Premium roles to `gpt-6.3-astra` and raised `analyst` from `high` to `xhigh`.
+- Raised Premium `worker` and `verifier` from `medium` to `high`, and `deep_reviewer` from `xhigh` to `max`.
 
 ### GPT-6.2 model pins — 2026-11-18
 
