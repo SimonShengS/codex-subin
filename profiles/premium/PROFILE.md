@@ -6,16 +6,16 @@ Premium is an optional higher-tier Profile for demanding work whose failure cost
 |---|---|---:|
 | `default` | `gpt-6.3-astra` | `medium` |
 | `explorer` | `gpt-6.3-astra` | `low` |
-| `analyst` | `gpt-6.3-astra` | `xhigh` |
-| `worker` | `gpt-6.3-astra` | `high` |
-| `verifier` | `gpt-6.3-astra` | `high` |
+| `analyst` | `gpt-6.3-astra` | `high` |
+| `worker` | `gpt-6.3-astra` | `medium` |
+| `verifier` | `gpt-6.3-astra` | `medium` |
 | `reviewer` | `gpt-6.3-astra` | `high` |
-| `deep_reviewer` | `gpt-6.3-astra` | `max` |
+| `deep_reviewer` | `gpt-6.3-astra` | `xhigh` |
 
 ## Decision record
 
 - Designed 2026-10-29. On 2026-12-12, all seven roles moved to GPT-6.3 Astra and Analyst moved from `high` to `xhigh`. The maintainer's Codex model catalog lists `gpt-6.3-astra` with every effort used by this package.
-- Use `low` for focused discovery, `medium` for general delegation, `high` for implementation, verification, and bounded review, `xhigh` for analysis, and `max` for premise-level and cross-boundary challenge.
+- Use `low` for focused discovery, `medium` for general delegation, implementation, and verification, `high` for analysis and bounded review, and `xhigh` for premise-level and cross-boundary challenge.
 - Runtime status: historical probes cover other mappings and do not verify activation of this one. Run a Full Runtime Probe after applying it.
 - Rollback choice: restore the complete [Quality package](../quality/PROFILE.md), restart Codex, and run a [Full Runtime Probe](../../prompts/verify-runtime.md).
 

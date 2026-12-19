@@ -4,6 +4,8 @@ All notable changes to Codex Subin are documented here.
 
 ## [Unreleased]
 
+- Lowered Premium `worker` and `verifier` to `medium`, `analyst` to `high`, and `deep_reviewer` to `xhigh`.
+
 ### Premium GPT-6.3 Astra — 2026-12-12
 
 - Upgraded all seven Premium roles to `gpt-6.3-astra` and raised `analyst` from `high` to `xhigh`.

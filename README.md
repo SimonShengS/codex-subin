@@ -76,11 +76,11 @@ The Efficient Profile is identical except for `worker`, which uses `gpt-6-luna /
 |---|---|---:|---|
 | `default` | `gpt-6.3-astra` | `medium` | General delegated work and fallback |
 | `explorer` | `gpt-6.3-astra` | `low` | Focused evidence and execution-path discovery |
-| `analyst` | `gpt-6.3-astra` | `xhigh` | Alternatives, architecture, and synthesis |
-| `worker` | `gpt-6.3-astra` | `high` | Scoped implementation, debugging, and fixes |
-| `verifier` | `gpt-6.3-astra` | `high` | Objective checks with explicit criteria |
+| `analyst` | `gpt-6.3-astra` | `high` | Alternatives, architecture, and synthesis |
+| `worker` | `gpt-6.3-astra` | `medium` | Scoped implementation, debugging, and fixes |
+| `verifier` | `gpt-6.3-astra` | `medium` | Objective checks with explicit criteria |
 | `reviewer` | `gpt-6.3-astra` | `high` | Bounded routine artifact review |
-| `deep_reviewer` | `gpt-6.3-astra` | `max` | Premise and cross-boundary challenge |
+| `deep_reviewer` | `gpt-6.3-astra` | `xhigh` | Premise and cross-boundary challenge |
 
 Premium's [Profile decision record](profiles/premium/PROFILE.md) records the model listed in the maintainer’s Codex catalog and the rationale for these assignments. Historical probes do not verify activation of this mapping; comparative quality, elapsed time, and consumption remain unverified.
 
